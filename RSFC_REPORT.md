@@ -1,32 +1,32 @@
-# Quality Assessment for rsfc 0.1.9
+# Quality Assessment for rsfc 0.2.1
 
-An automated assessment of the rsfc tool based on the EVERSE software quality indicators, run on 2026-09-16.
+An automated assessment of the rsfc tool based on the EVERSE software quality indicators, run on 2026-11-05.
 
 ## General Information
 
 - **Software:** rsfc
 - **Repository:** https://github.com/oeg-upm/rsfc
-- **Assessment date:** 2026-09-16T11:01:04Z
+- **Assessment date:** 2026-11-05T13:43:48Z
 - **Total checks:** 43
 
 ## Summary
 
 - **Passed (`true`)**: 34
-- **Failed (`false`)**: 8
-- **Errors (`error`)**: 1
+- **Failed (`false`)**: 9
+- **Errors (`error`)**: 0
 
 ## Results Table
 
 | TEST ID | Short Description | Output |
 | --- | --- | --- |
-| [RSFC-01-1](https://w3id.org/rsfc/test/RSFC-01-1) | There is an identifier and it resolves | error |
+| [RSFC-01-1](https://w3id.org/rsfc/test/RSFC-01-1) | There is an identifier and it resolves | true |
 | [RSFC-01-2](https://w3id.org/rsfc/test/RSFC-01-2) | There is an identifier in the metadata files | true |
 | [RSFC-01-3](https://w3id.org/rsfc/test/RSFC-01-3) | There is an identifier and it follows a common schema | true |
 | [RSFC-03-1](https://w3id.org/rsfc/test/RSFC-03-1) | The software has releases | true |
 | [RSFC-03-2](https://w3id.org/rsfc/test/RSFC-03-2) | Releases have version and identifier | true |
 | [RSFC-03-3](https://w3id.org/rsfc/test/RSFC-03-3) | Release versions follow SemVer or CalVer | true |
 | [RSFC-03-4](https://w3id.org/rsfc/test/RSFC-03-4) | Release identifiers follow the same scheme | true |
-| [RSFC-03-5](https://w3id.org/rsfc/test/RSFC-03-5) | Last release version corresponds to version in package file | true |
+| [RSFC-03-5](https://w3id.org/rsfc/test/RSFC-03-5) | Last release version corresponds to version in package file | false |
 | [RSFC-03-6](https://w3id.org/rsfc/test/RSFC-03-6) | There is a version number stated in metadata files | true |
 | [RSFC-04-1](https://w3id.org/rsfc/test/RSFC-04-1) | Metadata files exist | true |
 | [RSFC-04-2](https://w3id.org/rsfc/test/RSFC-04-2) | There is a README file | true |
@@ -41,7 +41,7 @@ An automated assessment of the rsfc tool based on the EVERSE software quality in
 | [RSFC-06-2](https://w3id.org/rsfc/test/RSFC-06-2) | Contributors are declared | true |
 | [RSFC-06-3](https://w3id.org/rsfc/test/RSFC-06-3) | Authors have an ORCID assigned | false |
 | [RSFC-07-1](https://w3id.org/rsfc/test/RSFC-07-1) | There is an identifier in README or CITATION | true |
-| [RSFC-07-2](https://w3id.org/rsfc/test/RSFC-07-2) | Software identifier resolves and links back to software | false |
+| [RSFC-07-2](https://w3id.org/rsfc/test/RSFC-07-2) | Software identifier resolves and links back to software | true |
 | [RSFC-08-1](https://w3id.org/rsfc/test/RSFC-08-1) | Metadata record is found in SWHeritage | false |
 | [RSFC-08-2](https://w3id.org/rsfc/test/RSFC-08-2) | Metadata record is found in Zenodo | true |
 | [RSFC-09-1](https://w3id.org/rsfc/test/RSFC-09-1) | Repository is from Github or Gitlab | true |
@@ -56,7 +56,7 @@ An automated assessment of the rsfc tool based on the EVERSE software quality in
 | [RSFC-15-2](https://w3id.org/rsfc/test/RSFC-15-2) | License is in SPDX format | true |
 | [RSFC-16-1](https://w3id.org/rsfc/test/RSFC-16-1) | License is referenced in metadata files | true |
 | [RSFC-17-2](https://w3id.org/rsfc/test/RSFC-17-2) | Repository has a commit history | true |
-| [RSFC-17-3](https://w3id.org/rsfc/test/RSFC-17-3) | Commits are linked to issues | true |
+| [RSFC-17-3](https://w3id.org/rsfc/test/RSFC-17-3) | Commits are linked to issues | false |
 | [RSFC-18-1](https://w3id.org/rsfc/test/RSFC-18-1) | There are citations | true |
 | [RSFC-19-1](https://w3id.org/rsfc/test/RSFC-19-1) | Repository has continuous integration workflows | true |
 | [RSFC-20-1](https://w3id.org/rsfc/test/RSFC-20-1) | Repository has an issue tracker | true |
@@ -150,16 +150,6 @@ An automated assessment of the rsfc tool based on the EVERSE software quality in
 	- https://raw.githubusercontent.com/oeg-upm/rsfc/main/pyproject.toml
 - **Suggestions:** N/A
 
-<a id="descriptive_metadata-https---w3id-org-rsfc-test-rsfc-06-2"></a>
-#### Contributors are declared
-
-- **Test ID:** https://w3id.org/rsfc/test/RSFC-06-2
-- **Result:** true
-- **Process:** Searches for contributors in various files of the repository (i.e. codemeta.json, pyproject.toml, pom.xml)'
-- **Evidence:** Contributors were found in:
-	- https://raw.githubusercontent.com/oeg-upm/rsfc/main/codemeta.json
-- **Suggestions:** N/A
-
 <a id="descriptive_metadata-https---w3id-org-rsfc-test-rsfc-06-3"></a>
 #### Authors have an ORCID
 
@@ -182,6 +172,18 @@ An automated assessment of the rsfc tool based on the EVERSE software quality in
 - **Evidence:** Could not find any support channels in the repository
 - **Suggestions:** You should give the users an active support channel in case they want to ask questions or have discussions with your developers
 
+### has_active_contributors
+
+<a id="has_active_contributors-https---w3id-org-rsfc-test-rsfc-06-2"></a>
+#### Contributors are declared
+
+- **Test ID:** https://w3id.org/rsfc/test/RSFC-06-2
+- **Result:** true
+- **Process:** Searches for contributors in various files of the repository (i.e. codemeta.json, pyproject.toml, pom.xml)'
+- **Evidence:** Contributors were found in:
+	- https://raw.githubusercontent.com/oeg-upm/rsfc/main/codemeta.json
+- **Suggestions:** N/A
+
 ### has_contribution_guidelines
 
 <a id="has_contribution_guidelines-https---w3id-org-rsfc-test-rsfc-21-1"></a>
@@ -202,6 +204,7 @@ An automated assessment of the rsfc tool based on the EVERSE software quality in
 - **Result:** true
 - **Process:** Searches for release tags in the repository
 - **Evidence:** These releases were found:
+	- https://github.com/oeg-upm/rsfc/releases/tag/v0.2.0
 	- https://github.com/oeg-upm/rsfc/releases/tag/v0.1.9
 	- https://github.com/oeg-upm/rsfc/releases/tag/v0.1.8
 	- https://github.com/oeg-upm/rsfc/releases/tag/v0.1.7
@@ -245,10 +248,10 @@ An automated assessment of the rsfc tool based on the EVERSE software quality in
 #### Last release consistency
 
 - **Test ID:** https://w3id.org/rsfc/test/RSFC-03-5
-- **Result:** true
+- **Result:** false
 - **Process:** Checks if the latest release tag matches the version stated in the codemeta or package files of the repository
-- **Evidence:** Latest release matches the latest version stated in the metadata files
-- **Suggestions:** N/A
+- **Evidence:** Latest release does not match the latest version stated
+- **Suggestions:** It is good practice to keep consistency between the version of your latest release and the version in your metadata files
 
 ### persistent_and_unique_identifier
 
@@ -256,10 +259,10 @@ An automated assessment of the rsfc tool based on the EVERSE software quality in
 #### There is an identifier and resolves
 
 - **Test ID:** https://w3id.org/rsfc/test/RSFC-01-1
-- **Result:** error
+- **Result:** true
 - **Process:** Searches for an identifier (i.e. DOI or SWHID) in the README file of the repository
-- **Evidence:** Something went wrong when trying to resolve the identifier
-- **Suggestions:** None
+- **Evidence:** Found the identifier https://doi.org/10.5281/zenodo.16531481 in the README and it resolves
+- **Suggestions:** N/A
 
 <a id="persistent_and_unique_identifier-https---w3id-org-rsfc-test-rsfc-01-2"></a>
 #### There is an identifier associated with the software
@@ -294,10 +297,10 @@ An automated assessment of the rsfc tool based on the EVERSE software quality in
 #### Software identifier resolves to software
 
 - **Test ID:** https://w3id.org/rsfc/test/RSFC-07-2
-- **Result:** false
+- **Result:** true
 - **Process:** Checks if the identifier found in the README file or metadata files (i.e. codemeta.json, CITATION.cff) resolves to a page that links back to the software repository
-- **Evidence:** DOI found but not resolvable
-- **Suggestions:** You should make sure that your identifier is resolvable and persistent. More information at https://everse.software/RSQKit/software_identifiers
+- **Evidence:** The landing page of the software's identifier https://doi.org/10.5281/zenodo.16531481 links back to the software repository
+- **Suggestions:** N/A
 
 ### repository_workflows
 
@@ -332,7 +335,7 @@ An automated assessment of the rsfc tool based on the EVERSE software quality in
 - **Process:** Searches for dependencies in project configuration files, README and dependencies files such as requirements.txt
 - **Evidence:** Requirements were found in:
 	- https://raw.githubusercontent.com/oeg-upm/rsfc/main/pyproject.toml
-	- https://raw.githubusercontent.com/oeg-upm/rsfc/main/requirements.txt, https://raw.githubusercontent.com/oeg-upm/rsfc/main/pyproject.toml
+	- https://raw.githubusercontent.com/oeg-upm/rsfc/main/pyproject.toml, https://raw.githubusercontent.com/oeg-upm/rsfc/main/requirements.txt
 	- https://raw.githubusercontent.com/oeg-upm/rsfc/main/README.md
 - **Suggestions:** N/A
 
@@ -361,6 +364,8 @@ An automated assessment of the rsfc tool based on the EVERSE software quality in
 	- https://raw.githubusercontent.com/oeg-upm/rsfc/main/pyproject.toml
 	- https://raw.githubusercontent.com/oeg-upm/rsfc/main/pyproject.toml
 	- https://raw.githubusercontent.com/oeg-upm/rsfc/main/pyproject.toml
+	- https://raw.githubusercontent.com/oeg-upm/rsfc/main/requirements.txt
+	- https://raw.githubusercontent.com/oeg-upm/rsfc/main/pyproject.toml
 	- https://raw.githubusercontent.com/oeg-upm/rsfc/main/pyproject.toml
 	- https://raw.githubusercontent.com/oeg-upm/rsfc/main/pyproject.toml
 	- https://raw.githubusercontent.com/oeg-upm/rsfc/main/pyproject.toml
@@ -433,12 +438,10 @@ An automated assessment of the rsfc tool based on the EVERSE software quality in
 	- https://raw.githubusercontent.com/oeg-upm/rsfc/main/pyproject.toml
 	- https://raw.githubusercontent.com/oeg-upm/rsfc/main/pyproject.toml
 	- https://raw.githubusercontent.com/oeg-upm/rsfc/main/pyproject.toml
-	- https://raw.githubusercontent.com/oeg-upm/rsfc/main/pyproject.toml
-	- https://raw.githubusercontent.com/oeg-upm/rsfc/main/pyproject.toml
-	- https://raw.githubusercontent.com/oeg-upm/rsfc/main/pyproject.toml
-	- https://raw.githubusercontent.com/oeg-upm/rsfc/main/pyproject.toml
 	- https://raw.githubusercontent.com/oeg-upm/rsfc/main/requirements.txt
-	- https://raw.githubusercontent.com/oeg-upm/rsfc/main/requirements.txt
+	- https://raw.githubusercontent.com/oeg-upm/rsfc/main/pyproject.toml
+	- https://raw.githubusercontent.com/oeg-upm/rsfc/main/pyproject.toml
+	- https://raw.githubusercontent.com/oeg-upm/rsfc/main/pyproject.toml
 	- https://raw.githubusercontent.com/oeg-upm/rsfc/main/requirements.txt
 	- https://raw.githubusercontent.com/oeg-upm/rsfc/main/requirements.txt
 	- https://raw.githubusercontent.com/oeg-upm/rsfc/main/requirements.txt
@@ -597,8 +600,8 @@ An automated assessment of the rsfc tool based on the EVERSE software quality in
 - **Result:** true
 - **Process:** Searches for a file named 'LICENSE' or 'LICENSE.md' in the root of the repository.
 - **Evidence:** A license was found in:
-	- https://raw.githubusercontent.com/oeg-upm/rsfc/main/LICENSE
 	- https://raw.githubusercontent.com/oeg-upm/rsfc/main/pyproject.toml
+	- https://raw.githubusercontent.com/oeg-upm/rsfc/main/LICENSE
 	- https://raw.githubusercontent.com/oeg-upm/rsfc/main/codemeta.json
 	- https://raw.githubusercontent.com/oeg-upm/rsfc/main/CITATION.cff
 - **Suggestions:** N/A
@@ -686,18 +689,17 @@ An automated assessment of the rsfc tool based on the EVERSE software quality in
 - **Result:** true
 - **Process:** Checks if the software repository has a commits history
 - **Evidence:** A commit history was found in:
-	- https://api.github.com/repos/oeg-upm/rsfc/commits?sha=main&since=2026-06-18T11:00:24.888552+00:00&per_page=100
+	- https://api.github.com/repos/oeg-upm/rsfc/commits?sha=main&since=2026-08-07T13:43:37.114438+00:00&per_page=100
 - **Suggestions:** N/A
 
 <a id="version_control_use-https---w3id-org-rsfc-test-rsfc-17-3"></a>
 #### Commits are linked to issues
 
 - **Test ID:** https://w3id.org/rsfc/test/RSFC-17-3
-- **Result:** true
+- **Result:** false
 - **Process:** Checks if there is at least one of the existing issues (opened or closed) referenced in any of the commits made in the default branch of the repository
-- **Evidence:** There is at least one commit linked to an issue
-	- Commit '93ebfb1' linked to Issue #52
-- **Suggestions:** N/A
+- **Evidence:** There is not any commits linked to any issues in the repository
+- **Suggestions:** It is good practice to indicate in your commits which issues you are targeting or solving
 
 ### versioning_standards_use
 
