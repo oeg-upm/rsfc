@@ -3,7 +3,7 @@ from datetime import datetime, timedelta, timezone
 import urllib
 import yaml
 from rsfc.utils import constants
-from rsfc.utils.exceptions import GithubRateLimitExceeded
+from rsfc.utils.exceptions import GithubRateLimitExceeded, RepositoryNotFoundError, UnsupportedRepositoryError
 
 def _is_gitlab_instance(host, timeout=10):
     # Check if this is a gitlab instance
@@ -22,7 +22,7 @@ def detect_repo_type(repo_url):
         return constants.REPO_TYPES[0]                      # "GITHUB"
     if "gitlab" in host or _is_gitlab_instance(host):
         return constants.REPO_TYPES[1]                      # "GITLAB"
-    raise ValueError(
+    raise UnsupportedRepositoryError(
         f"Unsupported or undetectable forge for host '{host}' "
         f"(only GitHub and GitLab, including self-hosted, are supported)."
     )
@@ -35,7 +35,8 @@ class GithubHarvester:
         self.repo_type = self.get_repo_type()
         self.session = self.init_session()
         self.api_url = self.get_repo_api_url()
-        self.repo_branch = branch or tag or self.get_repo_default_branch()
+        self.repo_info = self.get_repo_info()
+        self.repo_branch = branch or tag or self.repo_info.get("default_branch", "main")
         self.version = self.get_soft_version()
         self.cff = self.get_cff_file()
         self.codemeta = self.get_codemeta_file()
@@ -82,10 +83,26 @@ class GithubHarvester:
     def get_repo_type(self):
         return detect_repo_type(self.repo_url)
     
-    def get_repo_default_branch(self):
-        res = self.safe_request("GET", self.api_url)
-        data = res.json()
-        return data.get("default_branch", "main")
+    def get_repo_info(self):
+        """
+        Fetch the repository's basic info. Always called (even with -b or -v)
+        to make sure the repository exists before going any further.
+        """
+        try:
+            return self.safe_request("GET", self.api_url).json()
+        except requests.HTTPError as e:
+            status = e.response.status_code if e.response is not None else None
+            if status in (401, 403, 404):
+                # GitHub and GitLab also return 404 for private repos when no token is given
+                raise RepositoryNotFoundError(
+                    f"Repository '{self.repo_url}' not found (HTTP {status}). "
+                    "Check the URL, or pass a token with '-t' if it is private."
+                ) from e
+            raise
+        except requests.ConnectionError as e:
+            raise RepositoryNotFoundError(
+                f"Could not connect to '{self.repo_url}'. Check your connection and the URL."
+            ) from e
     
     
     def get_codemeta_file(self):

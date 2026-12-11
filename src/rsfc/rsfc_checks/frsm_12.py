@@ -6,7 +6,7 @@ from rsfc.utils.registry import test_registry
 
 
 @test_registry.register_test("RSFC-12-1", args=["somef_data"])
-def test_reference_publication(somef_data):
+def reference_publication(somef_data):
     ref_pub_found = []
     article_citations_found = []
 

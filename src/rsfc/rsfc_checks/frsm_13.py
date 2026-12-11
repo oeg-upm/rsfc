@@ -6,7 +6,7 @@ from rsfc.utils.registry import test_registry
 
 
 @test_registry.register_test("RSFC-13-1", args=["somef_data"])
-def test_dependencies_declared(somef_data):
+def dependencies_declared(somef_data):
     if "requirements" not in somef_data:
         output = "false"
         evidence = constants.EVIDENCE_NO_DEPENDENCIES
@@ -39,7 +39,7 @@ def test_dependencies_declared(somef_data):
 
 
 @test_registry.register_test("RSFC-13-2", args=["somef_data"])
-def test_installation_instructions(somef_data):
+def installation_instructions(somef_data):
     if "installation" in somef_data and somef_data["installation"]:
         output = "false"
         evidence = constants.EVIDENCE_NO_INSTALLATION
@@ -83,7 +83,7 @@ def test_installation_instructions(somef_data):
 
 
 @test_registry.register_test("RSFC-13-3", args=["somef_data"])
-def test_dependencies_have_version(somef_data):
+def dependencies_have_version(somef_data):
     if "requirements" not in somef_data:
         output = "false"
         evidence = constants.EVIDENCE_NO_DEPENDENCIES
@@ -130,7 +130,7 @@ def test_dependencies_have_version(somef_data):
 
 
 @test_registry.register_test("RSFC-13-4", args=["somef_data"])
-def test_dependencies_in_machine_readable_file(somef_data):
+def dependencies_in_machine_readable_file(somef_data):
     if "requirements" not in somef_data:
         output = "false"
         evidence = constants.EVIDENCE_NO_DEPENDENCIES

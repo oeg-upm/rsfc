@@ -6,7 +6,7 @@ from rsfc.utils.registry import test_registry
 
 
 @test_registry.register_test("RSFC-04-1", args=["somef_data", "gh_data"])
-def test_metadata_exists(somef_data, gh_data):
+def metadata_exists(somef_data, gh_data):
     metadata_files = {
         "CITATION.cff": False,
         "codemeta.json": False,
@@ -51,7 +51,7 @@ def test_metadata_exists(somef_data, gh_data):
 
 
 @test_registry.register_test("RSFC-04-2", args=["somef_data"])
-def test_readme_exists(somef_data):
+def readme_exists(somef_data):
     if "readme_url" in somef_data:
         output = "true"
         evidence = constants.EVIDENCE_DOCUMENTATION_README
@@ -75,7 +75,7 @@ def test_readme_exists(somef_data):
 
 
 @test_registry.register_test("RSFC-04-3", args=["somef_data"])
-def test_title_description(somef_data):
+def title_description(somef_data):
     title_evidence_part = None
     desc_evidence_part = None
 
@@ -158,7 +158,7 @@ def test_title_description(somef_data):
 
 
 @test_registry.register_test("RSFC-04-4", args=["somef_data"])
-def test_descriptive_metadata(somef_data):
+def descriptive_metadata(somef_data):
     desc_sources = set()
     lang_sources = set()
     date_sources = set()
@@ -242,7 +242,7 @@ def test_descriptive_metadata(somef_data):
 
 
 @test_registry.register_test("RSFC-04-5", args=["gh_data"])
-def test_codemeta_exists(gh_data):
+def codemeta_exists(gh_data):
     if gh_data.codemeta != None:
         output = "true"
         evidence = constants.EVIDENCE_METADATA_CODEMETA

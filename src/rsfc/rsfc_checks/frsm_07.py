@@ -8,7 +8,7 @@ from rsfc.utils.registry import test_registry
 
 
 @test_registry.register_test("RSFC-07-1", args=["somef_data"])
-def test_identifier_in_readme_citation(somef_data):
+def identifier_in_readme_citation(somef_data):
     readme_ids = []
     citation_ids = []
 
@@ -78,7 +78,7 @@ def test_identifier_in_readme_citation(somef_data):
 
 
 @test_registry.register_test("RSFC-07-2", args=["somef_data", "repo_url"])
-def test_identifier_resolves_to_software(somef_data, repo_url):
+def identifier_resolves_to_software(somef_data, repo_url):
     output = "false"
     evidence = constants.EVIDENCE_NO_IDENTIFIER_FOUND
     suggest = constants.SUGGEST_NO_IDENTIFIER

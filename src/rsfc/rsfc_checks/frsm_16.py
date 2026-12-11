@@ -6,7 +6,7 @@ from rsfc.utils.registry import test_registry
 
 
 @test_registry.register_test("RSFC-16-1", args=["somef_data"])
-def test_license_info_in_metadata_files(somef_data):
+def license_info_in_metadata_files(somef_data):
     license_info = {"codemeta": None, "CITATION.cff": None, "package": None}
 
     if "license" in somef_data:

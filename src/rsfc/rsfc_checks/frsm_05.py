@@ -6,7 +6,7 @@ from rsfc.utils.registry import test_registry
 
 
 @test_registry.register_test("RSFC-05-1", args=["somef_data"])
-def test_repo_status(somef_data):
+def repo_status(somef_data):
     unique_sources = set()
 
     if "repository_status" in somef_data and isinstance(
@@ -45,7 +45,7 @@ def test_repo_status(somef_data):
 
 
 @test_registry.register_test("RSFC-05-2", args=["somef_data"])
-def test_contact_support_documentation(somef_data):
+def contact_support_documentation(somef_data):
     unique_sources = set()
 
     keys_to_check = ["contact", "support", "support_channels"]
@@ -85,7 +85,7 @@ def test_contact_support_documentation(somef_data):
 
 
 @test_registry.register_test("RSFC-05-3", args=["somef_data"])
-def test_software_documentation(somef_data):
+def software_documentation(somef_data):
     rtd = False
     readme = False
     sources = set()
@@ -143,7 +143,7 @@ def test_software_documentation(somef_data):
 
 
 @test_registry.register_test("RSFC-05-4", args=["somef_data"])
-def test_active_communication_channels(somef_data):
+def active_communication_channels(somef_data):
     unique_sources = set()
 
     if "support_channels" in somef_data and isinstance(

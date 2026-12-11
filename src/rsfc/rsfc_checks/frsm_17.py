@@ -5,7 +5,7 @@ from rsfc.utils.registry import test_registry
 
 ################################################### FRSM_17 ###################################################
 
-"""def test_repo_enabled_and_commits(somef_data, gh):
+"""def repo_enabled_and_commits(somef_data, gh):
 
     if 'repository_status' in somef_data and somef_data['repository_status'][0]['result']['value']:
         if '#active' in somef_data['repository_status'][0]['result']['value']:
@@ -39,7 +39,7 @@ from rsfc.utils.registry import test_registry
 
 
 @test_registry.register_test("RSFC-17-2", args=["gh_data"])
-def test_commit_history(gh_data):
+def commit_history(gh_data):
 
     commits = gh_data.commits
 
@@ -66,7 +66,7 @@ def test_commit_history(gh_data):
 
 
 @test_registry.register_test("RSFC-17-3", args=["gh_data"])
-def test_commits_linked_issues(gh_data):
+def commits_linked_issues(gh_data):
     commits = gh_data.commits
     issues = gh_data.issues
     commits_list = commits[1]

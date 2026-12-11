@@ -25,6 +25,7 @@
     {
       "@type": "https://w3id.org/ftr#TestResult",
       "description": {{ check['evidence'] | tojson }},
+      "title": "Results from test https://w3id.org/rsfc/test/{{ check['test_id'] }}",
       "hasAssociatedMetric": { 
         "@id": "{{ check['assessesIndicator']['@id'] }}"
       },
@@ -44,7 +45,8 @@
         "@type": "TestExecutionActivity",
         "used": {
           "@id": "{{url}}"
-        }
+        },
+        "endedAtTime": "{{ date_iso }}"
       }
     }{{ "," if not loop.last else "" }}
     {% endfor %}
