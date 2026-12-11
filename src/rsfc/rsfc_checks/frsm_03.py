@@ -8,7 +8,7 @@ from rsfc.utils.registry import test_registry
 
 
 @test_registry.register_test("RSFC-03-6", args=["somef_data"])
-def test_version_number_in_metadata(somef_data):
+def version_number_in_metadata(somef_data):
 
     if "version" in somef_data:
         output = "true"
@@ -46,7 +46,7 @@ def test_version_number_in_metadata(somef_data):
 
 
 @test_registry.register_test("RSFC-03-1", args=["somef_data"])
-def test_has_releases(somef_data):
+def has_releases(somef_data):
     if "releases" not in somef_data:
         output = "false"
         evidence = constants.EVIDENCE_NO_RELEASES
@@ -74,7 +74,7 @@ def test_has_releases(somef_data):
 
 
 @test_registry.register_test("RSFC-03-2", args=["somef_data"])
-def test_release_id_and_version(somef_data):
+def release_id_and_version(somef_data):
     if "releases" not in somef_data:
         output = "false"
         evidence = constants.EVIDENCE_NO_RELEASES
@@ -111,7 +111,7 @@ def test_release_id_and_version(somef_data):
 
 
 @test_registry.register_test("RSFC-03-3", args=["somef_data"])
-def test_semantic_versioning_standard(somef_data):
+def semantic_versioning_standard(somef_data):
     if (
         "releases" not in somef_data
         or not isinstance(somef_data["releases"], list)
@@ -174,7 +174,7 @@ def test_semantic_versioning_standard(somef_data):
 
 
 @test_registry.register_test("RSFC-03-4", args=["somef_data"])
-def test_version_scheme(somef_data):
+def version_scheme(somef_data):
     if "releases" not in somef_data:
         output = "false"
         evidence = constants.EVIDENCE_NO_RELEASES
@@ -219,7 +219,7 @@ def test_version_scheme(somef_data):
 
 
 @test_registry.register_test("RSFC-03-5", args=["somef_data"])
-def test_latest_release_consistency(somef_data):
+def latest_release_consistency(somef_data):
     latest_release = None
     version = None
 

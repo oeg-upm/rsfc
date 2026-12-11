@@ -6,7 +6,7 @@ from rsfc.utils.registry import test_registry
 
 
 @test_registry.register_test("RSFC-18-1", args=["somef_data"])
-def test_has_citation(somef_data):
+def has_citation(somef_data):
 
     if "citation" not in somef_data:
         output = "false"
@@ -46,7 +46,7 @@ def test_has_citation(somef_data):
 
 
 @test_registry.register_test("RSFC-19-1", args=["somef_data"])
-def test_repository_workflows(somef_data):
+def repository_workflows(somef_data):
 
     if "continuous_integration" not in somef_data:
         output = "false"
@@ -74,7 +74,7 @@ def test_repository_workflows(somef_data):
 
 
 @test_registry.register_test("RSFC-20-1", args=["somef_data"])
-def test_has_issue_tracker(somef_data):
+def has_issue_tracker(somef_data):
 
     if "issue_tracker" not in somef_data:
         output = "false"
@@ -108,7 +108,7 @@ def test_has_issue_tracker(somef_data):
 
 
 @test_registry.register_test("RSFC-21-1", args=["somef_data"])
-def test_has_contribution_guidelines(somef_data):
+def has_contribution_guidelines(somef_data):
     if "contributing_guidelines" not in somef_data:
         output = "false"
         evidence = constants.EVIDENCE_NO_CONTRIBUTION_GUIDELINES
@@ -143,7 +143,7 @@ def test_has_contribution_guidelines(somef_data):
 
 
 @test_registry.register_test("RSFC-22-1", args=["somef_data"])
-def test_containerized(somef_data):
+def containerized(somef_data):
 
     unique_sources = set()
 

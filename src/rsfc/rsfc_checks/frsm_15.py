@@ -6,7 +6,7 @@ from rsfc.utils.registry import test_registry
 
 
 @test_registry.register_test("RSFC-15-1", args=["somef_data"])
-def test_has_license(somef_data):
+def has_license(somef_data):
     if "license" not in somef_data:
         output = "false"
         evidence = constants.EVIDENCE_NO_LICENSE
@@ -39,7 +39,7 @@ def test_has_license(somef_data):
 
 
 @test_registry.register_test("RSFC-15-2", args=["somef_data"])
-def test_license_spdx_compliant(somef_data):
+def license_spdx_compliant(somef_data):
     output = "false"
     evidence = None
 
@@ -88,7 +88,7 @@ def test_license_spdx_compliant(somef_data):
     return check.convert()
 
 
-"""def test_license_information_provided(somef_data):
+"""def license_information_provided(somef_data):
 
     if 'license' not in somef_data:
         output = "false"

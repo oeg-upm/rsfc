@@ -6,7 +6,7 @@ from rsfc.utils.registry import test_registry
 
 
 @test_registry.register_test("RSFC-06-1", args=["somef_data"])
-def test_authors(somef_data):
+def authors(somef_data):
     unique_sources = set()
 
     if "author" in somef_data and isinstance(somef_data["author"], list):
@@ -57,7 +57,7 @@ def test_authors(somef_data):
 
 
 @test_registry.register_test("RSFC-06-2", args=["somef_data"])
-def test_contributors(somef_data):
+def contributors(somef_data):
     unique_sources = set()
 
     if "contributor" in somef_data and isinstance(somef_data["contributor"], list):
@@ -94,7 +94,7 @@ def test_contributors(somef_data):
 
 
 @test_registry.register_test("RSFC-06-3", args=["somef_data"])
-def test_authors_orcids(somef_data):
+def authors_orcids(somef_data):
     missing_orcid_sources = set()
 
     has_codemeta_authors = False

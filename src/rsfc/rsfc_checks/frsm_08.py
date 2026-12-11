@@ -6,7 +6,7 @@ from rsfc.utils.registry import test_registry
 
 
 @test_registry.register_test("RSFC-08-1", args=["somef_data"])
-def test_metadata_record_in_software_heritage(somef_data):
+def metadata_record_in_software_heritage(somef_data):
     swh_identifiers = []
 
     if "identifier" in somef_data:
@@ -46,7 +46,7 @@ def test_metadata_record_in_software_heritage(somef_data):
 
 
 @test_registry.register_test("RSFC-08-2", args=["somef_data"])
-def test_metadata_record_in_zenodo(somef_data):
+def metadata_record_in_zenodo(somef_data):
     zenodo_identifiers = []
 
     if "identifier" in somef_data:

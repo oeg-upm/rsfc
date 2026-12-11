@@ -6,7 +6,7 @@ import json
 
 class ExecutionContext:
     
-    def __init__(self, repo, branch, tag, metadata, token, s, mode):
+    def __init__(self, repo, branch, tag, metadata, token, s, mode, doi=None):
         self.repo = repo
         self.somef_kwargs = {
             "threshold": 0.8,
@@ -21,14 +21,17 @@ class ExecutionContext:
             self.gh_data = None
         elif mode == "remote":
             self.evaluated_tests = constants.REMOTE_EXEC_TESTS
-            self.somef_kwargs["repo_url"] = self.repo
+            if doi:
+                self.somef_kwargs["doi"] = doi
+            else:
+                self.somef_kwargs["repo_url"] = self.repo
             self.gh_data = gt.GithubHarvester(self.repo, branch, tag, token)
         if metadata == None:
             self.somef_data = self.run_somef(branch, tag, token, s)
         else:
             self.somef_data = self.load_metadata(metadata)
         self.sw_name, self.sw_version = self.get_basic_metadata(self.somef_data)
-        self.sw_id = None
+        self.sw_id = doi
     
     
     def run_somef(self, branch, tag, token, s):
@@ -79,4 +82,3 @@ class ExecutionContext:
             "sw_version": self.sw_version,
             "sw_id": self.sw_id
         }
-        

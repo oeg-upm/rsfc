@@ -7,7 +7,7 @@ from rsfc.utils.registry import test_registry
 
 
 @test_registry.register_test("RSFC-14-1", args=["gh_data"])
-def test_presence_of_tests(gh_data):
+def presence_of_tests(gh_data):
     test_evidences = gh_data.tests
 
     if test_evidences:
@@ -49,7 +49,7 @@ def test_presence_of_tests(gh_data):
 
 
 @test_registry.register_test("RSFC-14-2", args=["somef_data"])
-def test_github_action_tests(somef_data):
+def github_action_tests(somef_data):
     sources = ""
 
     if "continuous_integration" not in somef_data:
@@ -92,7 +92,7 @@ def test_github_action_tests(somef_data):
     return check.convert()
 
 
-"""def test_has_no_known_bugs(gh_data):
+"""def has_no_known_bugs(gh_data):
     if len(gh_data.bug_issues) == 0:
         output = "true"
         evidence = constants.EVIDENCE_NO_ISSUES_BUG

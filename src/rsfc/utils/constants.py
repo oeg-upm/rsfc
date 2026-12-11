@@ -1,6 +1,12 @@
 #Zenodo Regex
 
 REGEX_ZENODO_BADGE = r'https://zenodo\.org/badge/latestdoi/\d+'
+ZENODO_API_BASE = "https://zenodo.org/api"
+REGEX_ZENODO_RECORD_ID = r'(?:10\.5281/zenodo\.|zenodo\.org/records?/)(\d+)'
+REGEX_ZENODO_REPOSITORY = (
+    r'(https?://(?:github\.com|gitlab\.com)/[^/\s]+/[^/\s#?]+)'
+    r'(?:/(?:-/)?tree/([^/\s#?]+))?'
+)
 REGEX_DOI_URL = r'https://doi\.org/\S+'
 
 #Software Heritage Regex
@@ -565,7 +571,7 @@ CHECKERS_DICT = {
     'rsfc' : {
         'name' : 'RSFC',
         'id' : 'https://w3id.org/rsfc/',
-        'version' : '0.2.2'
+        'version' : '0.2.3'
     }
 }
 
@@ -709,7 +715,7 @@ LOCAL_EXEC_TESTS = [
     "RSFC-14-2",
     "RSFC-15-1",
     "RSFC-15-2",
-    "RSFC-16-1,"
+    "RSFC-16-1",
     "RSFC-18-1",
     "RSFC-19-1",
     "RSFC-21-1",
