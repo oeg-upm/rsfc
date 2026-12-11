@@ -1,46 +1,9 @@
 [
     {
-        "@id": "https://github.com/andriumon",
-        "@type": [
-            "http://www.w3.org/2006/vcard/ns#Individual"
-        ],
-        "http://www.w3.org/2006/vcard/ns#fn": [
-            {
-                "@type": "http://www.w3.org/2001/XMLSchema#string",
-                "@value": "Andres Montero"
-            }
-        ],
-        "http://www.w3.org/2006/vcard/ns#hasEmail": [
-            {
-                "@id": "mailto:andres.montero.martin@upm.es"
-            }
-        ]
-    },
-    {
-        "@id": "https://ror.org/03n6nwv02",
-        "@type": [
-            "http://www.w3.org/2006/vcard/ns#Organization"
-        ],
-        "http://purl.org/dc/terms/identifier": [
-            {
-                "@value": "https://ror.org/02h3v0f81"
-            }
-        ],
-        "http://www.w3.org/2000/01/rdf-schema#label": [
-            {
-                "@value": "Universidad Politécnica de Madrid"
-            }
-        ],
-        "http://www.w3.org/2006/vcard/ns#url": [
-            {
-                "@id": "https://www.upm.es/"
-            }
-        ]
-    },
-    {
         "@id": "https://w3id.org/rsfc/metric/FRSM-12",
         "@type": [
-            "http://www.w3.org/ns/dqv#Metric"
+            "http://www.w3.org/ns/dqv#Metric",
+            "https://w3id.org/ftr#Metric"
         ],
         "http://purl.org/dc/terms/creator": [
             {
@@ -151,24 +114,81 @@
         ]
     },
     {
-        "@id": "https://doi.org/10.25504/FAIRsharing.6d7a69",
+        "@id": "https://w3id.org/rsfc/benchmark/FAIR4RS",
+        "@type": [
+            "https://w3id.org/ftr#Benchmark"
+        ],
         "http://purl.org/dc/terms/description": [
             {
                 "@language": "en",
-                "@value": "Software includes qualified references to other objects"
+                "@value": "Benchmark for FAIR research software based on the metrics from the FAIR-IMPACT deliverable."
             }
         ],
-        "http://vivoweb.org/ontology/core#abbreviation": [
+        "http://purl.org/dc/terms/title": [
             {
-                "@type": "http://www.w3.org/2001/XMLSchema#string",
-                "@value": "I2"
+                "@language": "en",
+                "@value": "General Benchmark for RSFC"
+            }
+        ]
+    },
+    {
+        "@id": "https://oeg.fi.upm.es",
+        "@type": [
+            "http://www.w3.org/2006/vcard/ns#Organization"
+        ],
+        "http://www.w3.org/2000/01/rdf-schema#label": [
+            {
+                "@value": "Ontology Engineering Group"
+            }
+        ],
+        "http://www.w3.org/2006/vcard/ns#url": [
+            {
+                "@id": "https://oeg.fi.upm.es/"
+            }
+        ]
+    },
+    {
+        "@id": "https://ror.org/03n6nwv02",
+        "@type": [
+            "http://www.w3.org/2006/vcard/ns#Organization"
+        ],
+        "http://purl.org/dc/terms/identifier": [
+            {
+                "@value": "https://ror.org/02h3v0f81"
             }
         ],
         "http://www.w3.org/2000/01/rdf-schema#label": [
             {
-                "@type": "http://www.w3.org/2001/XMLSchema#string",
-                "@value": "I2"
+                "@value": "Universidad Politécnica de Madrid"
             }
+        ],
+        "http://www.w3.org/2006/vcard/ns#url": [
+            {
+                "@id": "https://www.upm.es/"
+            }
+        ]
+    },
+    {
+        "@id": "https://github.com/andriumon",
+        "@type": [
+            "http://www.w3.org/2006/vcard/ns#Individual"
+        ],
+        "http://www.w3.org/2006/vcard/ns#fn": [
+            {
+                "@type": "http://www.w3.org/2001/XMLSchema#string",
+                "@value": "Andres Montero"
+            }
+        ],
+        "http://www.w3.org/2006/vcard/ns#hasEmail": [
+            {
+                "@id": "mailto:andres.montero.martin@upm.es"
+            }
+        ]
+    },
+    {
+        "@id": "https://w3id.org/rsfc/test/RSFC-12-1",
+        "@type": [
+            "https://w3id.org/ftr#Test"
         ]
     },
     {
@@ -189,42 +209,23 @@
         ]
     },
     {
-        "@id": "https://w3id.org/rsfc/benchmark/FAIR4RS",
-        "@type": [
-            "https://w3id.org/ftr#Benchmark"
-        ],
+        "@id": "https://doi.org/10.25504/FAIRsharing.6d7a69",
         "http://purl.org/dc/terms/description": [
             {
                 "@language": "en",
-                "@value": "Benchmark for FAIR research software based on the metrics from the FAIR-IMPACT deliverable."
+                "@value": "Software includes qualified references to other objects"
             }
         ],
-        "http://purl.org/dc/terms/title": [
+        "http://vivoweb.org/ontology/core#abbreviation": [
             {
-                "@language": "en",
-                "@value": "General Benchmark for RSFC"
+                "@type": "http://www.w3.org/2001/XMLSchema#string",
+                "@value": "I2"
             }
-        ]
-    },
-    {
-        "@id": "https://w3id.org/rsfc/test/RSFC-12-1",
-        "@type": [
-            "https://w3id.org/ftr#Test"
-        ]
-    },
-    {
-        "@id": "https://oeg.fi.upm.es",
-        "@type": [
-            "http://www.w3.org/2006/vcard/ns#Organization"
         ],
         "http://www.w3.org/2000/01/rdf-schema#label": [
             {
-                "@value": "Ontology Engineering Group"
-            }
-        ],
-        "http://www.w3.org/2006/vcard/ns#url": [
-            {
-                "@id": "https://oeg.fi.upm.es/"
+                "@type": "http://www.w3.org/2001/XMLSchema#string",
+                "@value": "I2"
             }
         ]
     }
