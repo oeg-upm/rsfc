@@ -9,8 +9,10 @@
 @prefix dqv: <http://www.w3.org/ns/dqv#> .
 @prefix vivo: <http://vivoweb.org/ontology/core#> . 
 @prefix dpv: <https://w3id.org/dpv#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
 
-<https://w3id.org/rsfc/metric/FRSM-06> a dqv:Metric ;
+
+<https://w3id.org/rsfc/metric/FRSM-06> a dqv:Metric, ftr:Metric ;
 	dcterms:identifier "https://w3id.org/rsfc/metric/FRSM-06" ;
 	dcterms:title "Does the software include metadata about the contributors and their roles?"@en ;
 	dcterms:description """ 

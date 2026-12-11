@@ -9,8 +9,10 @@
 @prefix dqv: <http://www.w3.org/ns/dqv#> .
 @prefix vivo: <http://vivoweb.org/ontology/core#> . 
 @prefix dpv: <https://w3id.org/dpv#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
 
-<https://w3id.org/rsfc/metric/FRSM-14> a dqv:Metric ;
+
+<https://w3id.org/rsfc/metric/FRSM-14> a dqv:Metric, ftr:Metric ;
 	dcterms:identifier "https://w3id.org/rsfc/metric/FRSM-14" ;
 	dcterms:title "Does the software come with test cases to demonstrate it is working?"@en ;
 	dcterms:description """ 

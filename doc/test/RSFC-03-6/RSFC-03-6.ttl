@@ -58,5 +58,5 @@
 <https://w3id.org/rsfc/repository>
     foaf:homePage <https://github.com/oeg-upm/rsfc> ;
     dcterms:description "Main repository for Research Software Quality Checks (RSFC) code and documentation"@en .
-<https://w3id.org/everse/i/indicators/descriptive_metadata> a dqv:Metric ;
+<https://w3id.org/everse/i/indicators/descriptive_metadata> a dqv:Metric, ftr:Metric ;
     owl:sameAs <https://doi.org/10.25504/FAIRsharing.ea8b47> .

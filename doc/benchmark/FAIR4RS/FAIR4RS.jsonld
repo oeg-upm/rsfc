@@ -1,8 +1,57 @@
 [
     {
+        "@id": "https://w3id.org/everse/i/indicators/uses_tool_for_warnings_or_mistakes",
+        "@type": [
+            "http://www.w3.org/ns/dqv#Metric",
+            "https://w3id.org/ftr#Metric"
+        ],
+        "http://purl.org/dc/terms/identifier": [
+            {
+                "@value": "https://w3id.org/everse/i/indicators/uses_tool_for_warnings_or_mistakes"
+            }
+        ],
+        "http://vivoweb.org/ontology/core#abbreviation": [
+            {
+                "@type": "http://www.w3.org/2001/XMLSchema#string",
+                "@value": "tool warnings or mistakes"
+            }
+        ],
+        "http://www.w3.org/2000/01/rdf-schema#label": [
+            {
+                "@type": "http://www.w3.org/2001/XMLSchema#string",
+                "@value": "Software uses a tool for warnings or mistakes"
+            }
+        ]
+    },
+    {
+        "@id": "https://w3id.org/everse/i/indicators/software_documentation",
+        "@type": [
+            "http://www.w3.org/ns/dqv#Metric",
+            "https://w3id.org/ftr#Metric"
+        ],
+        "http://purl.org/dc/terms/identifier": [
+            {
+                "@value": "https://w3id.org/everse/i/indicators/software_documentation"
+            }
+        ],
+        "http://vivoweb.org/ontology/core#abbreviation": [
+            {
+                "@type": "http://www.w3.org/2001/XMLSchema#string",
+                "@value": "documentation"
+            }
+        ],
+        "http://www.w3.org/2000/01/rdf-schema#label": [
+            {
+                "@type": "http://www.w3.org/2001/XMLSchema#string",
+                "@value": "Software has documentation"
+            }
+        ]
+    },
+    {
         "@id": "https://w3id.org/everse/i/indicators/descriptive_metadata",
         "@type": [
-            "http://www.w3.org/ns/dqv#Metric"
+            "http://www.w3.org/ns/dqv#Metric",
+            "https://w3id.org/ftr#Metric"
         ],
         "http://purl.org/dc/terms/identifier": [
             {
@@ -23,32 +72,10 @@
         ]
     },
     {
-        "@id": "https://w3id.org/everse/i/indicators/version_control_use",
-        "@type": [
-            "http://www.w3.org/ns/dqv#Metric"
-        ],
-        "http://purl.org/dc/terms/identifier": [
-            {
-                "@value": "https://w3id.org/everse/i/indicators/version_control_use"
-            }
-        ],
-        "http://vivoweb.org/ontology/core#abbreviation": [
-            {
-                "@type": "http://www.w3.org/2001/XMLSchema#string",
-                "@value": "version control"
-            }
-        ],
-        "http://www.w3.org/2000/01/rdf-schema#label": [
-            {
-                "@type": "http://www.w3.org/2001/XMLSchema#string",
-                "@value": "Software makes use of version control"
-            }
-        ]
-    },
-    {
         "@id": "https://w3id.org/everse/i/indicators/archived_in_scholarly_repository",
         "@type": [
-            "http://www.w3.org/ns/dqv#Metric"
+            "http://www.w3.org/ns/dqv#Metric",
+            "https://w3id.org/ftr#Metric"
         ],
         "http://purl.org/dc/terms/identifier": [
             {
@@ -69,32 +96,10 @@
         ]
     },
     {
-        "@id": "https://w3id.org/everse/i/indicators/listed_in_registry",
-        "@type": [
-            "http://www.w3.org/ns/dqv#Metric"
-        ],
-        "http://purl.org/dc/terms/identifier": [
-            {
-                "@value": "https://w3id.org/everse/i/indicators/listed_in_registry"
-            }
-        ],
-        "http://vivoweb.org/ontology/core#abbreviation": [
-            {
-                "@type": "http://www.w3.org/2001/XMLSchema#string",
-                "@value": "listed in registry"
-            }
-        ],
-        "http://www.w3.org/2000/01/rdf-schema#label": [
-            {
-                "@type": "http://www.w3.org/2001/XMLSchema#string",
-                "@value": "Software is listed in a registry"
-            }
-        ]
-    },
-    {
         "@id": "https://w3id.org/everse/i/indicators/software_has_tests",
         "@type": [
-            "http://www.w3.org/ns/dqv#Metric"
+            "http://www.w3.org/ns/dqv#Metric",
+            "https://w3id.org/ftr#Metric"
         ],
         "http://purl.org/dc/terms/identifier": [
             {
@@ -115,48 +120,74 @@
         ]
     },
     {
-        "@id": "https://w3id.org/everse/i/indicators/software_has_license",
+        "@id": "https://w3id.org/everse/i/indicators/codemeta_completeness",
         "@type": [
-            "http://www.w3.org/ns/dqv#Metric"
+            "http://www.w3.org/ns/dqv#Metric",
+            "https://w3id.org/ftr#Metric"
         ],
         "http://purl.org/dc/terms/identifier": [
             {
-                "@value": "https://w3id.org/everse/i/indicators/software_has_license"
+                "@value": "https://w3id.org/everse/i/indicators/codemeta_completeness"
             }
         ],
         "http://vivoweb.org/ontology/core#abbreviation": [
             {
                 "@type": "http://www.w3.org/2001/XMLSchema#string",
-                "@value": "has license"
+                "@value": "completeness"
             }
         ],
         "http://www.w3.org/2000/01/rdf-schema#label": [
             {
                 "@type": "http://www.w3.org/2001/XMLSchema#string",
-                "@value": "Software has license"
+                "@value": "CodeMeta completeness"
             }
         ]
     },
     {
-        "@id": "https://w3id.org/everse/i/indicators/software_has_citation",
+        "@id": "https://w3id.org/everse/i/indicators/requirements_specified",
         "@type": [
-            "http://www.w3.org/ns/dqv#Metric"
+            "http://www.w3.org/ns/dqv#Metric",
+            "https://w3id.org/ftr#Metric"
         ],
         "http://purl.org/dc/terms/identifier": [
             {
-                "@value": "https://w3id.org/everse/i/indicators/software_has_citation"
+                "@value": "https://w3id.org/everse/i/indicators/requirements_specified"
             }
         ],
         "http://vivoweb.org/ontology/core#abbreviation": [
             {
                 "@type": "http://www.w3.org/2001/XMLSchema#string",
-                "@value": "uses citation"
+                "@value": "requirements"
             }
         ],
         "http://www.w3.org/2000/01/rdf-schema#label": [
             {
                 "@type": "http://www.w3.org/2001/XMLSchema#string",
-                "@value": "Software uses citation"
+                "@value": "Software specifies requirements"
+            }
+        ]
+    },
+    {
+        "@id": "https://w3id.org/everse/i/indicators/has_no_linting_issues",
+        "@type": [
+            "http://www.w3.org/ns/dqv#Metric",
+            "https://w3id.org/ftr#Metric"
+        ],
+        "http://purl.org/dc/terms/identifier": [
+            {
+                "@value": "https://w3id.org/everse/i/indicators/has_no_linting_issues"
+            }
+        ],
+        "http://vivoweb.org/ontology/core#abbreviation": [
+            {
+                "@type": "http://www.w3.org/2001/XMLSchema#string",
+                "@value": "no linting issues"
+            }
+        ],
+        "http://www.w3.org/2000/01/rdf-schema#label": [
+            {
+                "@type": "http://www.w3.org/2001/XMLSchema#string",
+                "@value": "Software has no linting issues"
             }
         ]
     },
@@ -178,9 +209,82 @@
         ]
     },
     {
+        "@id": "https://w3id.org/everse/i/indicators/listed_in_registry",
+        "@type": [
+            "http://www.w3.org/ns/dqv#Metric",
+            "https://w3id.org/ftr#Metric"
+        ],
+        "http://purl.org/dc/terms/identifier": [
+            {
+                "@value": "https://w3id.org/everse/i/indicators/listed_in_registry"
+            }
+        ],
+        "http://vivoweb.org/ontology/core#abbreviation": [
+            {
+                "@type": "http://www.w3.org/2001/XMLSchema#string",
+                "@value": "listed in registry"
+            }
+        ],
+        "http://www.w3.org/2000/01/rdf-schema#label": [
+            {
+                "@type": "http://www.w3.org/2001/XMLSchema#string",
+                "@value": "Software is listed in a registry"
+            }
+        ]
+    },
+    {
+        "@id": "https://w3id.org/everse/i/indicators/versioning_standards_use",
+        "@type": [
+            "http://www.w3.org/ns/dqv#Metric",
+            "https://w3id.org/ftr#Metric"
+        ],
+        "http://purl.org/dc/terms/identifier": [
+            {
+                "@value": "https://w3id.org/everse/i/indicators/versioning_standards_use"
+            }
+        ],
+        "http://vivoweb.org/ontology/core#abbreviation": [
+            {
+                "@type": "http://www.w3.org/2001/XMLSchema#string",
+                "@value": "versioning standard"
+            }
+        ],
+        "http://www.w3.org/2000/01/rdf-schema#label": [
+            {
+                "@type": "http://www.w3.org/2001/XMLSchema#string",
+                "@value": "Software follows versioning standards"
+            }
+        ]
+    },
+    {
+        "@id": "https://w3id.org/everse/i/indicators/software_has_license",
+        "@type": [
+            "http://www.w3.org/ns/dqv#Metric",
+            "https://w3id.org/ftr#Metric"
+        ],
+        "http://purl.org/dc/terms/identifier": [
+            {
+                "@value": "https://w3id.org/everse/i/indicators/software_has_license"
+            }
+        ],
+        "http://vivoweb.org/ontology/core#abbreviation": [
+            {
+                "@type": "http://www.w3.org/2001/XMLSchema#string",
+                "@value": "has license"
+            }
+        ],
+        "http://www.w3.org/2000/01/rdf-schema#label": [
+            {
+                "@type": "http://www.w3.org/2001/XMLSchema#string",
+                "@value": "Software has license"
+            }
+        ]
+    },
+    {
         "@id": "https://w3id.org/everse/i/indicators/persistent_and_unique_identifier",
         "@type": [
-            "http://www.w3.org/ns/dqv#Metric"
+            "http://www.w3.org/ns/dqv#Metric",
+            "https://w3id.org/ftr#Metric"
         ],
         "http://purl.org/dc/terms/identifier": [
             {
@@ -218,117 +322,50 @@
         ]
     },
     {
-        "@id": "https://w3id.org/everse/i/indicators/versioning_standards_use",
+        "@id": "https://w3id.org/everse/i/indicators/software_has_citation",
         "@type": [
-            "http://www.w3.org/ns/dqv#Metric"
+            "http://www.w3.org/ns/dqv#Metric",
+            "https://w3id.org/ftr#Metric"
         ],
         "http://purl.org/dc/terms/identifier": [
             {
-                "@value": "https://w3id.org/everse/i/indicators/versioning_standards_use"
+                "@value": "https://w3id.org/everse/i/indicators/software_has_citation"
             }
         ],
         "http://vivoweb.org/ontology/core#abbreviation": [
             {
                 "@type": "http://www.w3.org/2001/XMLSchema#string",
-                "@value": "versioning standard"
+                "@value": "uses citation"
             }
         ],
         "http://www.w3.org/2000/01/rdf-schema#label": [
             {
                 "@type": "http://www.w3.org/2001/XMLSchema#string",
-                "@value": "Software follows versioning standards"
+                "@value": "Software uses citation"
             }
         ]
     },
     {
-        "@id": "https://w3id.org/everse/i/indicators/codemeta_completeness",
+        "@id": "https://w3id.org/everse/i/indicators/version_control_use",
         "@type": [
-            "http://www.w3.org/ns/dqv#Metric"
+            "http://www.w3.org/ns/dqv#Metric",
+            "https://w3id.org/ftr#Metric"
         ],
         "http://purl.org/dc/terms/identifier": [
             {
-                "@value": "https://w3id.org/everse/i/indicators/codemeta_completeness"
+                "@value": "https://w3id.org/everse/i/indicators/version_control_use"
             }
         ],
         "http://vivoweb.org/ontology/core#abbreviation": [
             {
                 "@type": "http://www.w3.org/2001/XMLSchema#string",
-                "@value": "completeness"
+                "@value": "version control"
             }
         ],
         "http://www.w3.org/2000/01/rdf-schema#label": [
             {
                 "@type": "http://www.w3.org/2001/XMLSchema#string",
-                "@value": "CodeMeta completeness"
-            }
-        ]
-    },
-    {
-        "@id": "https://w3id.org/everse/i/indicators/uses_tool_for_warnings_or_mistakes",
-        "@type": [
-            "http://www.w3.org/ns/dqv#Metric"
-        ],
-        "http://purl.org/dc/terms/identifier": [
-            {
-                "@value": "https://w3id.org/everse/i/indicators/uses_tool_for_warnings_or_mistakes"
-            }
-        ],
-        "http://vivoweb.org/ontology/core#abbreviation": [
-            {
-                "@type": "http://www.w3.org/2001/XMLSchema#string",
-                "@value": "tool warnings or mistakes"
-            }
-        ],
-        "http://www.w3.org/2000/01/rdf-schema#label": [
-            {
-                "@type": "http://www.w3.org/2001/XMLSchema#string",
-                "@value": "Software uses a tool for warnings or mistakes"
-            }
-        ]
-    },
-    {
-        "@id": "https://w3id.org/everse/i/indicators/has_no_linting_issues",
-        "@type": [
-            "http://www.w3.org/ns/dqv#Metric"
-        ],
-        "http://purl.org/dc/terms/identifier": [
-            {
-                "@value": "https://w3id.org/everse/i/indicators/has_no_linting_issues"
-            }
-        ],
-        "http://vivoweb.org/ontology/core#abbreviation": [
-            {
-                "@type": "http://www.w3.org/2001/XMLSchema#string",
-                "@value": "no linting issues"
-            }
-        ],
-        "http://www.w3.org/2000/01/rdf-schema#label": [
-            {
-                "@type": "http://www.w3.org/2001/XMLSchema#string",
-                "@value": "Software has no linting issues"
-            }
-        ]
-    },
-    {
-        "@id": "https://w3id.org/everse/i/indicators/software_documentation",
-        "@type": [
-            "http://www.w3.org/ns/dqv#Metric"
-        ],
-        "http://purl.org/dc/terms/identifier": [
-            {
-                "@value": "https://w3id.org/everse/i/indicators/software_documentation"
-            }
-        ],
-        "http://vivoweb.org/ontology/core#abbreviation": [
-            {
-                "@type": "http://www.w3.org/2001/XMLSchema#string",
-                "@value": "documentation"
-            }
-        ],
-        "http://www.w3.org/2000/01/rdf-schema#label": [
-            {
-                "@type": "http://www.w3.org/2001/XMLSchema#string",
-                "@value": "Software has documentation"
+                "@value": "Software makes use of version control"
             }
         ]
     },
@@ -468,29 +505,6 @@
             {
                 "@language": "en",
                 "@value": "Active"
-            }
-        ]
-    },
-    {
-        "@id": "https://w3id.org/everse/i/indicators/requirements_specified",
-        "@type": [
-            "http://www.w3.org/ns/dqv#Metric"
-        ],
-        "http://purl.org/dc/terms/identifier": [
-            {
-                "@value": "https://w3id.org/everse/i/indicators/requirements_specified"
-            }
-        ],
-        "http://vivoweb.org/ontology/core#abbreviation": [
-            {
-                "@type": "http://www.w3.org/2001/XMLSchema#string",
-                "@value": "requirements"
-            }
-        ],
-        "http://www.w3.org/2000/01/rdf-schema#label": [
-            {
-                "@type": "http://www.w3.org/2001/XMLSchema#string",
-                "@value": "Software specifies requirements"
             }
         ]
     }
