@@ -25,95 +25,99 @@
 	dcterms:license <http://creativecommons.org/licenses/by/4.0/> ;
 	ftr:status "Active"@en ;
     ftr:hasAssociatedMetric 
-		<https://w3id.org/everse/i/indicators/archived_in_scholarly_repository> ,
-		<https://w3id.org/everse/i/indicators/archived_in_software_heritage> ,
-		<https://w3id.org/everse/i/indicators/codemeta_completeness> ,
-		<https://w3id.org/everse/i/indicators/descriptive_metadata> ,
-	    <https://w3id.org/everse/i/indicators/software_has_citation> ,
 		<https://w3id.org/everse/i/indicators/software_has_license> ,
-		<https://w3id.org/everse/i/indicators/has_no_linting_issues> ,
-		<https://w3id.org/everse/i/indicators/listed_in_registry> ,
-      	<https://w3id.org/everse/i/indicators/persistent_and_unique_identifier> ,
-        <https://w3id.org/everse/i/indicators/requirements_specified> ,
-   		<https://w3id.org/everse/i/indicators/software_documentation> ,
-		<https://w3id.org/everse/i/indicators/software_has_tests> ,
-		<https://w3id.org/everse/i/indicators/uses_tool_for_warnings_or_mistakes> ,
+	    <https://w3id.org/everse/i/indicators/software_has_citation> ,
+	    <https://w3id.org/everse/i/indicators/has_releases> ,
+		<https://w3id.org/everse/i/indicators/repository_workflows> ,
 		<https://w3id.org/everse/i/indicators/version_control_use> ,
-		<https://w3id.org/everse/i/indicators/versioning_standards_use> .
+        <https://w3id.org/everse/i/indicators/requirements_specified> ,
+   		<https://w3id.org/everse/i/indicators/software_has_documentation> ,
+      	<https://w3id.org/everse/i/indicators/persistent_and_unique_identifier> ,
+		<https://w3id.org/everse/i/indicators/descriptive_metadata> ,
+		<https://w3id.org/everse/i/indicators/software_has_tests> ,
+		<https://w3id.org/everse/i/indicators/archived_in_software_heritage> ,
+		<https://w3id.org/everse/i/indicators/archived_in_scholarly_repository> ,
+		<https://w3id.org/everse/i/indicators/versioning_standards_use> ,
+		<https://w3id.org/everse/i/indicators/support_issue_tracking> ,
+		<https://w3id.org/everse/i/indicators/has_contribution_guidelines> ,
+		<https://w3id.org/everse/i/indicators/software_is_containerized> ,
+		<https://w3id.org/everse/i/indicators/has_active_communication_channels> ,
+		<https://w3id.org/everse/i/indicators/has_active_contributors> .
 <https://orcid.org/0000-0003-0454-7145> a vcard:Individual;
 	vcard:fn "Daniel Garijo"^^xsd:string ;
 	vcard:hasEmail <mailto:dgarijo@upm.es> .
 <https://github.com/andriumon> a vcard:Individual;
 	vcard:fn "Andres Montero"^^xsd:string ;
 	vcard:hasEmail <mailto:andres.montero.martin@upm.es> .
-<https://w3id.org/everse/i/indicators/archived_in_scholarly_repository> a dqv:Metric, ftr:Metric ;
-	dcterms:identifier "https://w3id.org/everse/i/indicators/archived_in_scholarly_repository" ;
-	rdfs:label "Software is archived in a scholarly repository"^^xsd:string ;
-    vivo:abbreviation "scholarly repository"^^xsd:string .
-<https://w3id.org/everse/i/indicators/codemeta_completeness> a dqv:Metric, ftr:Metric ;
-	dcterms:identifier "https://w3id.org/everse/i/indicators/codemeta_completeness" ;
-	rdfs:label "CodeMeta completeness"^^xsd:string ;
-    vivo:abbreviation "completeness"^^xsd:string .
-<https://w3id.org/everse/i/indicators/descriptive_metadata> a dqv:Metric, ftr:Metric ;
-	dcterms:identifier "https://w3id.org/everse/i/indicators/descriptive_metadata" ;
-	rdfs:label "Software has descriptive metadata"^^xsd:string ;
-    vivo:abbreviation "descriptive metadata"^^xsd:string .
-<https://w3id.org/everse/i/indicators/software_has_citation> a dqv:Metric, ftr:Metric ;
-	dcterms:identifier "https://w3id.org/everse/i/indicators/software_has_citation" ;
-	rdfs:label "Software uses citation"^^xsd:string ;
-    vivo:abbreviation "uses citation"^^xsd:string .
 <https://w3id.org/everse/i/indicators/software_has_license> a dqv:Metric, ftr:Metric ;
 	dcterms:identifier "https://w3id.org/everse/i/indicators/software_has_license" ;
 	rdfs:label "Software has license"^^xsd:string ;
     vivo:abbreviation "has license"^^xsd:string .
-<https://w3id.org/everse/i/indicators/has_no_linting_issues> a dqv:Metric, ftr:Metric ;
-	dcterms:identifier "https://w3id.org/everse/i/indicators/has_no_linting_issues" ;
-	rdfs:label "Software has no linting issues"^^xsd:string ;
-    vivo:abbreviation "no linting issues"^^xsd:string .
-<https://w3id.org/everse/i/indicators/listed_in_registry> a dqv:Metric, ftr:Metric ;
-	dcterms:identifier "https://w3id.org/everse/i/indicators/listed_in_registry" ;
-	rdfs:label "Software is listed in a registry"^^xsd:string ;
-    vivo:abbreviation "listed in registry"^^xsd:string .
-<https://w3id.org/everse/i/indicators/persistent_and_unique_identifier> a dqv:Metric, ftr:Metric ;
-	dcterms:identifier "https://w3id.org/everse/i/indicators/persistent_and_unique_identifier" ;
-	rdfs:label "Software has persistent and unique identifier"^^xsd:string ;
-    vivo:abbreviation "unique identifier"^^xsd:string .
-<https://w3id.org/everse/i/indicators/requirements_specified> a dqv:Metric, ftr:Metric ;
-	dcterms:identifier "https://w3id.org/everse/i/indicators/requirements_specified" ;
-	rdfs:label "Software specifies requirements"^^xsd:string ;
-    vivo:abbreviation "requirements"^^xsd:string .
-<https://w3id.org/everse/i/indicators/software_documentation> a dqv:Metric, ftr:Metric ;
-	dcterms:identifier "https://w3id.org/everse/i/indicators/software_documentation" ;
-	rdfs:label "Software has documentation"^^xsd:string ;
-    vivo:abbreviation "documentation"^^xsd:string .
-<https://w3id.org/everse/i/indicators/software_has_tests> a dqv:Metric, ftr:Metric ;
-	dcterms:identifier "https://w3id.org/everse/i/indicators/software_has_tests" ;
-	rdfs:label "Software provides tests"^^xsd:string ;
-    vivo:abbreviation "has test"^^xsd:string .
-<https://w3id.org/everse/i/indicators/uses_tool_for_warnings_or_mistakes> a dqv:Metric, ftr:Metric ;
-	dcterms:identifier "https://w3id.org/everse/i/indicators/uses_tool_for_warnings_or_mistakes" ;
-	rdfs:label "Software uses a tool for warnings or mistakes"^^xsd:string ;
-    vivo:abbreviation "tool warnings or mistakes"^^xsd:string .
+<https://w3id.org/everse/i/indicators/software_has_citation> a dqv:Metric, ftr:Metric ;
+	dcterms:identifier "https://w3id.org/everse/i/indicators/software_has_citation" ;
+	rdfs:label "Software uses citation"^^xsd:string ;
+    vivo:abbreviation "uses citation"^^xsd:string .
+<https://w3id.org/everse/i/indicators/has_releases> a dqv:Metric, ftr:Metric ;
+	dcterms:identifier "https://w3id.org/everse/i/indicators/has_releases" ;
+	rdfs:label "Software has releases"^^xsd:string ;
+    vivo:abbreviation "has releases"^^xsd:string .
+<https://w3id.org/everse/i/indicators/repository_workflows> a dqv:Metric, ftr:Metric ;
+	dcterms:identifier "https://w3id.org/everse/i/indicators/repository_workflows" ;
+	rdfs:label "Software has ci/cd workflows in its repository"^^xsd:string ;
+    vivo:abbreviation "has ci/cd workflows"^^xsd:string .
 <https://w3id.org/everse/i/indicators/version_control_use> a dqv:Metric, ftr:Metric ;
 	dcterms:identifier "https://w3id.org/everse/i/indicators/version_control_use" ;
 	rdfs:label "Software makes use of version control"^^xsd:string ;
     vivo:abbreviation "version control"^^xsd:string .
+<https://w3id.org/everse/i/indicators/requirements_specified> a dqv:Metric, ftr:Metric ;
+	dcterms:identifier "https://w3id.org/everse/i/indicators/requirements_specified" ;
+	rdfs:label "Software specifies requirements"^^xsd:string ;
+    vivo:abbreviation "requirements"^^xsd:string .
+<https://w3id.org/everse/i/indicators/software_has_documentation> a dqv:Metric, ftr:Metric ;
+	dcterms:identifier "https://w3id.org/everse/i/indicators/software_has_documentation" ;
+	rdfs:label "Software has documentation"^^xsd:string ;
+    vivo:abbreviation "documentation"^^xsd:string .
+<https://w3id.org/everse/i/indicators/persistent_and_unique_identifier> a dqv:Metric, ftr:Metric ;
+	dcterms:identifier "https://w3id.org/everse/i/indicators/persistent_and_unique_identifier" ;
+	rdfs:label "Software has persistent and unique identifier"^^xsd:string ;
+    vivo:abbreviation "unique identifier"^^xsd:string .
+<https://w3id.org/everse/i/indicators/descriptive_metadata> a dqv:Metric, ftr:Metric ;
+	dcterms:identifier "https://w3id.org/everse/i/indicators/descriptive_metadata" ;
+	rdfs:label "Software has descriptive metadata"^^xsd:string ;
+    vivo:abbreviation "descriptive metadata"^^xsd:string .
+<https://w3id.org/everse/i/indicators/software_has_tests> a dqv:Metric, ftr:Metric ;
+	dcterms:identifier "https://w3id.org/everse/i/indicators/software_has_tests" ;
+	rdfs:label "Software provides tests"^^xsd:string ;
+    vivo:abbreviation "has test"^^xsd:string .
+<https://w3id.org/everse/i/indicators/archived_in_software_heritage> a dqv:Metric, ftr:Metric ;
+	dcterms:identifier "https://w3id.org/everse/i/indicators/archived_in_software_heritage" ;
+	rdfs:label "Software is archived in Software Heritage"^^xsd:string ;
+    vivo:abbreviation "archived in Software Heritage"^^xsd:string .
+<https://w3id.org/everse/i/indicators/archived_in_scholarly_repository> a dqv:Metric, ftr:Metric ;
+	dcterms:identifier "https://w3id.org/everse/i/indicators/archived_in_scholarly_repository" ;
+	rdfs:label "Software is archived in a scholarly repository"^^xsd:string ;
+    vivo:abbreviation "scholarly repository"^^xsd:string .
 <https://w3id.org/everse/i/indicators/versioning_standards_use> a dqv:Metric, ftr:Metric ;
 	dcterms:identifier "https://w3id.org/everse/i/indicators/versioning_standards_use" ;
 	rdfs:label "Software follows versioning standards"^^xsd:string ;
     vivo:abbreviation "versioning standard"^^xsd:string .
-
-
-
-
-
-
-
-
-
-
-
-
-
-	
-	
+<https://w3id.org/everse/i/indicators/support_issue_tracking> a dqv:Metric, ftr:Metric ;
+	dcterms:identifier "https://w3id.org/everse/i/indicators/support_issue_tracking" ;
+	rdfs:label "Software provides issue tracking"^^xsd:string ;
+    vivo:abbreviation "issue tracking"^^xsd:string .
+<https://w3id.org/everse/i/indicators/has_contribution_guidelines> a dqv:Metric, ftr:Metric ;
+	dcterms:identifier "https://w3id.org/everse/i/indicators/has_contribution_guidelines" ;
+	rdfs:label "Software repository has contribution guidelines"^^xsd:string ;
+    vivo:abbreviation "contribution guidelines"^^xsd:string .
+<https://w3id.org/everse/i/indicators/software_is_containerized> a dqv:Metric, ftr:Metric ;
+	dcterms:identifier "https://w3id.org/everse/i/indicators/software_is_containerized" ;
+	rdfs:label "The project's repository includes a container build file"^^xsd:string ;
+    vivo:abbreviation "is containerized"^^xsd:string .
+<https://w3id.org/everse/i/indicators/has_active_communication_channels> a dqv:Metric, ftr:Metric ;
+	dcterms:identifier "https://w3id.org/everse/i/indicators/has_active_communication_channels" ;
+	rdfs:label "Project has active communication channels"^^xsd:string ;
+    vivo:abbreviation "active communitation channels"^^xsd:string .
+<https://w3id.org/everse/i/indicators/has_active_contributors> a dqv:Metric, ftr:Metric ;
+	dcterms:identifier "https://w3id.org/everse/i/indicators/has_active_contributors" ;
+	rdfs:label "Project has active contributors beyond core maintainers"^^xsd:string ;
+    vivo:abbreviation "has active contributors"^^xsd:string .
