@@ -23,7 +23,7 @@ RUN poetry run pip install .
 
 RUN poetry run python -m nltk.downloader wordnet
 
-RUN poetry run somef configure -a
+RUN poetry run somef_core configure -a
 
 RUN mkdir -p /rsfc/rsfc_output
 VOLUME /rsfc/rsfc_output

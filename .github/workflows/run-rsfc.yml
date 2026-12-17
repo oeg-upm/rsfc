@@ -31,7 +31,7 @@ jobs:
       - name: Install RSFC
         run: pip install rsfc
       - name: Configure Somef
-        run: somef configure -a
+        run: somef_core configure -a
       - name: Download NLTK data (wordnet)
         run: |
           python -m nltk.downloader wordnet

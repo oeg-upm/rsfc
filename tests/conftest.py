@@ -35,18 +35,18 @@ if str(SRC_DIR) not in sys.path:
 # 2. Fake SOMEF if it is not installed
 # --------------------------------------------------------------------------- #
 try:  # pragma: no cover - depends on the environment
-    import somef.somef_cli  # noqa: F401
+    import somef_core.somef_cli  # noqa: F401
 except ImportError:  # pragma: no cover
-    _somef = types.ModuleType("somef")
-    _somef_cli = types.ModuleType("somef.somef_cli")
+    _somef = types.ModuleType("somef_core")
+    _somef_cli = types.ModuleType("somef_core.somef_cli")
 
     def _fake_run_cli(**kwargs):
         raise RuntimeError("SOMEF is not available in tests: mock it.")
 
     _somef_cli.run_cli = _fake_run_cli
     _somef.somef_cli = _somef_cli
-    sys.modules["somef"] = _somef
-    sys.modules["somef.somef_cli"] = _somef_cli
+    sys.modules["somef_core"] = _somef
+    sys.modules["somef_core.somef_cli"] = _somef_cli
 
 
 # --------------------------------------------------------------------------- #

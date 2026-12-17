@@ -5,7 +5,7 @@ import contextlib
 import subprocess
 from rsfc.utils.exceptions import GithubRateLimitExceeded
 
-from somef.somef_cli import run_cli
+from somef_core.somef_cli import run_cli
 
 
 class SomefHarvester:
@@ -21,14 +21,14 @@ class SomefHarvester:
         print("Configuring SOMEF...")
 
         if token:
-            configure = ["somef", "configure"]
+            configure = ["somef_core", "configure"]
             stdin_data = (
                 f"{token}\n"
                 "\n"*10
             )
 
         else:
-            configure = ["somef", "configure", "-a"]
+            configure = ["somef_core", "configure", "-a"]
             stdin_data = None
             
         try:

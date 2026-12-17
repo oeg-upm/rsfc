@@ -25,6 +25,7 @@ class ExecutionContext:
                 self.somef_kwargs["doi"] = doi
             else:
                 self.somef_kwargs["repo_url"] = self.repo
+            #REVISAR
             self.gh_data = gt.GithubHarvester(self.repo, branch, tag, token)
         if metadata == None:
             self.somef_data = self.run_somef(branch, tag, token, s)
